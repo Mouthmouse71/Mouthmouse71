@@ -1,0 +1,27 @@
+{
+  "name": "mouthmouse71",
+  "version": "1.0.0",
+  "description": "A well-structured project with clear directory organization",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "echo 'Development server'",
+    "build": "echo 'Building project'",
+    "test": "echo 'Running all tests'",
+    "test:unit": "echo 'Running unit tests'",
+    "test:integration": "echo 'Running integration tests'",
+    "test:e2e": "echo 'Running E2E tests'",
+    "lint": "echo 'Linting code'",
+    "format": "echo 'Formatting code'"
+  },
+  "keywords": [
+    "project-structure",
+    "boilerplate",
+    "template"
+  ],
+  "author": "Mouthmouse71",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mouthmouse71/Mouthmouse71.git"
+  }
+}
